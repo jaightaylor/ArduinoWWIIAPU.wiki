@@ -12,6 +12,7 @@
 
 [Discussion on oil pressure senders](http://arduino.stackexchange.com/questions/6487/oil-pressure-water-pressure-boost-pressure-turbo-engine)
 
+[Generator Control](http://smartdcgenerator.blogspot.com/)
 
 
 
