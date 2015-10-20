@@ -1,6 +1,6 @@
 Project Roadmap
 
-[[Build Stand]] This is building the test stand for the APU with all of the necessary bits.
+[[Stand Build]] This is building the test stand for the APU with all of the necessary bits.
 
 [[Features]] Talking about the features, yo.
 
