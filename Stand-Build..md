@@ -2,10 +2,10 @@ The APU is shaped a bit like R2D2. It's a 31" Cylinder with a dome on top that s
 
 This should be a fairly straightforward build, but there are several design considerations:
 
-1 Fuel Tank
+* Fuel Tank
 
-2 Oil Tank
+* Oil Tank
 
-3 Oil Cooler
+* Oil Cooler
 
-4 Control Panel
+* Control Panel
