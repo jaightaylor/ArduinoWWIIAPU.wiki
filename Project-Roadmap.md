@@ -1,9 +1,9 @@
 Timelines and sequence of events:
 
-1 Design and build test stand
+1. Design and build test stand
 
-2 Test fire APU with steam gauges
+1. Test fire APU with steam gauges
 
-3 Determine features we want to implement
+1. Determine features we want to implement
 
-4 Do this thing
+1. Do this thing
