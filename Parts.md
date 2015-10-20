@@ -8,5 +8,10 @@
 
 [Discussion on hall effect sensors and 555 debouncing](http://www.nerdkits.com/forum/thread/1074/)
 
+[Adafruit K type thermocouple breakout board](http://www.adafruit.com/products/1778?gclid=CKq9ga2V0MgCFZKMaQod5O8P3Q)
+
+[Discussion on oil pressure senders](http://arduino.stackexchange.com/questions/6487/oil-pressure-water-pressure-boost-pressure-turbo-engine)
+
+
 
 
