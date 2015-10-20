@@ -8,4 +8,6 @@
 
 [[IO]] All of the associated inputs and outputs.
 
-[[Schematics]] and drawings for boards and such.
+[[Schematics]] and drawings for boards and such
+
+[[Parts]] Links to parts we'll use
